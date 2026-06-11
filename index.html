@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aplikasi Absensi Karyawan</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <iframe src="http://localhost/AbsenSIKaryawan-master/" frameborder="0"></iframe>
+    <script>
+        // Pastikan XAMPP berjalan
+        fetch('http://localhost/AbsenSIKaryawan-master/')
+            .catch(function(error) {
+                alert('Pastikan XAMPP sudah berjalan dan Apache sudah di-start');
+            });
+    </script>
+</body>
+</html> 
